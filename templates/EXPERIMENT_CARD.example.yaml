@@ -1,0 +1,39 @@
+schema_version: 1
+experiment_id: REPLACE_WITH_REAL_ID
+status: planned
+research_question: REPLACE_WITH_QUESTION
+hypothesis: null
+analysis_type: exploratory
+commit: null
+environment:
+  name: null
+  version: null
+  horizon: null
+  observation_schema: null
+  action_schema: null
+  objective_and_constraints: null
+comparison:
+  treatment: null
+  baseline: null
+  equalized_budgets: []
+design:
+  independent_unit: null
+  randomization: null
+  sample_size: null
+  seeds: []
+  stopping_rule: null
+  exclusions: []
+model:
+  provider: null
+  identifier: null
+  settings: {}
+metrics:
+  primary: null
+  secondary: []
+cost:
+  estimated: null
+  actual: null
+outputs:
+  manifest: null
+  report: null
+limitations: []
