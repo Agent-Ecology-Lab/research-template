@@ -39,4 +39,4 @@ The supplied scaffold is MIT licensed. Project code, datasets, papers and third-
 
 ## Lab
 
-[Agent Ecology Lab](https://github.com/Agent-Ecology-Lab)
+[Agent Ecology Lab Website](https://agent-ecology-lab.github.io/) · [GitHub Organization](https://github.com/Agent-Ecology-Lab)
